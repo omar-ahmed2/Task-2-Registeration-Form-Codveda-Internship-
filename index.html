@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sign In / Sign Up</title>
+</head>
+
+<body>
+
+    <div class="page-wrapper">
+
+        <div class="card" id="card">
+
+            <!-- ── SIGN IN PANEL ── -->
+            <div class="panel" id="signin-panel">
+                <h1 class="panel-title">Welcome Back 👋</h1>
+                <p class="panel-sub">Sign in to your account</p>
+
+                <form id="signin-form" novalidate>
+
+                    <div class="field-group">
+                        <label for="si-email">Email</label>
+                        <input type="email" id="si-email" placeholder="you@example.com" />
+                        <span class="error-msg" id="si-email-err"></span>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="si-password">Password</label>
+                        <input type="password" id="si-password" placeholder="••••••••" />
+                        <span class="error-msg" id="si-password-err"></span>
+                    </div>
+
+                    <button type="submit" class="btn primary-btn">Sign In</button>
+
+                </form>
+
+                <p class="toggle-text">
+                    Don't have an account?
+                    <button class="toggle-link" id="go-signup">Create one</button>
+                </p>
+            </div>
+
+            <!-- ── SIGN UP PANEL ── -->
+            <div class="panel hidden" id="signup-panel">
+                <h1 class="panel-title">Join Us Today 🎉</h1>
+                <p class="panel-sub">Create your free account</p>
+
+                <form id="signup-form" novalidate>
+
+                    <div class="field-group">
+                        <label for="su-name">Full Name</label>
+                        <input type="text" id="su-name" placeholder="Jane Doe" />
+                        <span class="error-msg" id="su-name-err"></span>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="su-email">Email</label>
+                        <input type="email" id="su-email" placeholder="you@example.com" />
+                        <span class="error-msg" id="su-email-err"></span>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="su-phone">Phone Number</label>
+                        <input type="tel" id="su-phone" placeholder="01012345678" />
+                        <span class="error-msg" id="su-phone-err"></span>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="su-password">Password</label>
+                        <input type="password" id="su-password" placeholder="••••••••" />
+                        <span class="error-msg" id="su-password-err"></span>
+                    </div>
+
+                    <button type="submit" class="btn primary-btn">Create Account</button>
+
+                </form>
+
+                <p class="toggle-text">
+                    Already have an account?
+                    <button class="toggle-link" id="go-signin">Sign in</button>
+                </p>
+            </div>
+
+            <!-- ── SUCCESS MESSAGE ── -->
+            <div class="panel hidden" id="success-panel">
+                <div class="success-box">
+                    <div class="success-icon">✅</div>
+                    <h2 class="success-title" id="success-title">You're in!</h2>
+                    <p class="success-msg" id="success-msg">Welcome back. Redirecting you now…</p>
+                    <button class="btn secondary-btn" id="restart-btn">Back to Start</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
